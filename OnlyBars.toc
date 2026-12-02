@@ -1,10 +1,10 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: OnlyBars
 ## Notes: Extra action bars. Nothing else.
 ## Notes-esMX: Barras de acción extra. Nada más.
 ## Notes-esES: Barras de acción extra. Nada más.
 ## Author: iAthVo_Kr
-## Version: 1.0.0
+## Version: 1.0.1
 ## SavedVariables: OnlyBarsDB
 ## IconTexture: Interface\Icons\INV_Misc_Gear_01
 ## X-Curse-Project-ID: 1769762

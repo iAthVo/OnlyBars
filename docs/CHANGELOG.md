@@ -1,5 +1,13 @@
 # OnlyBars — Changelog
 
+## 1.0.1 — 2026-12-02
+
+### 🇲🇽 Español
+- Compatible con WoW 12.1.7 (interfaz 120107). Sin otros cambios.
+
+### 🇺🇸 English
+- Compatible with WoW 12.1.7 (interface 120107). No other changes.
+
 ## 1.0.0 — 2026-11-12
 
 ### 🇲🇽 Español

@@ -8,7 +8,7 @@
 Blizzard**, y que aparecen solo cuando las necesitas: en combate, en una banda, sin mascota, con tu
 spec de PvP… Sin reemplazar tu interfaz ni cambiar las barras del juego.
 
-![Versión](https://img.shields.io/badge/versión-1.0.0-c8a765) ![WoW](https://img.shields.io/badge/WoW-Retail%2012.1.5%20Midnight-1f6feb) ![Licencia](https://img.shields.io/badge/licencia-MIT-2ea043)
+![Versión](https://img.shields.io/badge/versión-1.0.1-c8a765) ![WoW](https://img.shields.io/badge/WoW-Retail%2012.1.7%20Midnight-1f6feb) ![Licencia](https://img.shields.io/badge/licencia-MIT-2ea043)
 
 ## ✨ Lo que hace
 
@@ -56,7 +56,7 @@ Todos los comandos funcionan también en inglés (`/ob help`, `/ob new`, `/ob fr
 
 ## 📋 Requisitos
 
-- World of Warcraft **Retail 12.1.5 (Midnight)**.
+- World of Warcraft **Retail 12.1.7 (Midnight)**.
 - **No necesita otros addons.**
 - Interfaz en **español** e **inglés**, según el idioma de tu cliente.
 
@@ -120,7 +120,7 @@ Every command also works in Spanish (`/ob ayuda`, `/ob nueva`, `/ob libre`…).
 
 ## 📋 Requirements
 
-- World of Warcraft **Retail 12.1.5 (Midnight)**.
+- World of Warcraft **Retail 12.1.7 (Midnight)**.
 - **No other addons required.**
 - Interface in **English** and **Spanish**, picked from your game client.
 
